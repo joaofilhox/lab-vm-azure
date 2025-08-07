@@ -33,7 +33,6 @@ Este repositório é parte do desafio prático da DIO para aprender a criar máq
 ## 📚 Fontes que usei
 
 - [Criar VM no Azure - Documentação Microsoft](https://learn.microsoft.com/pt-br/azure/virtual-machines/windows/quick-create-portal)
-- [GitHub Quick Start](https://github.com/digitalinnovationone/github-quickstart)
 
 ---
 
